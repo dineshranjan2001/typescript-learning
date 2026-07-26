@@ -1,0 +1,25 @@
+{
+  "name": "typescript-learning",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node dist/typeInferenceAndAnnotation.js",
+    "dev": "npx tsc"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dineshranjan2001/typescript-learning.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/dineshranjan2001/typescript-learning/issues"
+  },
+  "homepage": "https://github.com/dineshranjan2001/typescript-learning#readme",
+  "devDependencies": {
+    "typescript": "^7.0.2"
+  }
+}
